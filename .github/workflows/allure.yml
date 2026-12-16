@@ -3,10 +3,16 @@ name: allure
 on:
   workflow_dispatch:
 
+permissions:
+  contents: read
+
 jobs:
 
   test:
     runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      statuses: write
 
     steps:
       - name: Checkout Git Repo
